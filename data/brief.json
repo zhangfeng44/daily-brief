@@ -1,6 +1,6 @@
 {
-  "edition_title": "12 月 3 日，星期四",
-  "updated_label": "2026-12-03 05:25 北京时间",
+  "edition_title": "12 月 4 日，星期五",
+  "updated_label": "2026-12-04 08:58 北京时间",
   "estimated_minutes": 10,
   "market_label": "收盘或最近可得报价 · 非实时",
   "theme": "先分清事实、阅读框架和市场反应。政策利好与宏观风险可以并存；对中国经济尤其要观察地产、地方财政、价格、就业和人民币是否出现同向变化。",
@@ -38,11 +38,11 @@
     {
       "id": "us-macro",
       "section": "lead",
-      "source": "美国宏观 · Bloomberg.com · 优先来源",
-      "title": "由于交易员展望就业数据和美联储会议，国债下跌",
-      "original_title": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting",
+      "source": "美国宏观 · MarketWatch · 扩展来源",
+      "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+      "original_title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
       "summary": "一句话：联储系统对通胀、就业和货币政策作出沟通。它会影响利率预期，但单位官员讲话不等同于 FOMC 的正式决定。",
-      "time": "05:16",
+      "time": "21:53",
       "minutes": 3,
       "tags": [
         [
@@ -58,18 +58,18 @@
           "crypto"
         ]
       ],
-      "fact": "标题线索：由于交易员展望就业数据和美联储会议，国债下跌。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?。完整事实、数字与条件请以原文为准。",
       "why": "市场真正交易的是“通胀回落是否足以允许更宽松的利率路径”。讲话若强调通胀风险，通常会让降息预期更谨慎；若强调就业转弱，方向可能相反。",
-      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500下跌0.04%；BTC下跌0.39%；美元/人民币下跌0.06%；应把该变动与利率、美元是否同向一起看。",
+      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500上涨0.06%；BTC下跌10.34%；美元/人民币下跌0.04%；应把该变动与利率、美元是否同向一起看。",
       "uncertain": "下一步看 CPI、PCE、非农就业、失业率，以及下一次 FOMC 声明和点阵图，而不是只根据一次讲话下注。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting",
-      "sources": "原始来源：Bloomberg.com（优先来源）"
+      "url": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f",
+      "sources": "原始来源：MarketWatch（扩展来源）"
     },
     {
       "id": "trade-chain",
       "section": "lead",
       "source": "全球贸易 · South China Morning Post · 扩展来源",
-      "title": "美国新关税如何迫使印尼重新考虑对中国资本的依赖",
+      "title": "How new US tariffs are forcing Indonesia to rethink reliance on Chinese capital",
       "original_title": "How new US tariffs are forcing Indonesia to rethink reliance on Chinese capital",
       "summary": "Jakarta should not completely drop much-needed Chinese investments in its rush to appease the US, analysts say.",
       "time": "12:00",
@@ -88,7 +88,7 @@
           "risk"
         ]
       ],
-      "fact": "来源摘要：Jakarta should not completely drop much-needed Chinese investments in its rush to appease the US, analysts say. 标题线索：美国新关税如何迫使印尼重新考虑对中国资本的依赖。完整事实、数字与条件请以原文为准。",
+      "fact": "来源摘要：Jakarta should not completely drop much-needed Chinese investments in its rush to appease the US, analysts say. 标题线索：How new US tariffs are forcing Indonesia to rethink reliance on Chinese capital。完整事实、数字与条件请以原文为准。",
       "why": "这类案例的价值在于观察企业是否真的迁移订单和产能，而不只是宣布计划。若更多企业采取相似做法，关税成本会改变区域贸易流和部分行业的利润率。",
       "impact": "汽车零部件、电子、航运和北美制造链更值得跟踪。对中国相关资产，重点不是单一公司，而是转口、海外产能和订单转移是否形成趋势。",
       "uncertain": "下一步看关税生效范围、原产地规则、豁免条款，以及企业是否披露资本开支、库存或交付地的实质调整。",
@@ -128,11 +128,11 @@
     {
       "id": "us-markets",
       "section": "update",
-      "source": "美国市场 · Bloomberg.com · 优先来源",
-      "title": "芯片制造商停止疯狂运行，美国股市涨跌互现：市场结束",
-      "original_title": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap",
+      "source": "美国市场 · AP News · 优先来源",
+      "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
+      "original_title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
       "summary": "一句话：指数层面出现分化时，往往意味着盈利或宏观数据的利好不足以覆盖权重行业的压力。",
-      "time": "04:07",
+      "time": "06:02",
       "minutes": 1,
       "tags": [
         [
@@ -144,12 +144,12 @@
           "market"
         ]
       ],
-      "fact": "标题线索：芯片制造商停止疯狂运行，美国股市涨跌互现：市场结束。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days。完整事实、数字与条件请以原文为准。",
       "why": "如果芯片或大型科技股走弱，即便整体盈利不错，指数也可能承压，因为这些公司对标普和纳指的权重很高。要区分“市场整体变差”和“少数权重股拖累”。",
-      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500下跌0.04%；BTC下跌0.39%；美元/人民币下跌0.06%；若收益率同步上行，高估值板块通常更脆弱。",
+      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500上涨0.06%；BTC下跌10.34%；美元/人民币下跌0.04%；若收益率同步上行，高估值板块通常更脆弱。",
       "uncertain": "下一步看公司业绩指引、利润率和资本开支，而不是只看单季是否超预期；同时留意市场下跌是否扩散到非科技板块。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
-      "sources": "原始来源：Bloomberg.com（优先来源）"
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+      "sources": "原始来源：AP News（优先来源）"
     },
     {
       "id": "bitcoin",
@@ -172,7 +172,7 @@
       ],
       "fact": "标题线索：今日加密市场：比特币（BTC）价格反弹势头减弱，现货ETF连续10天资金净流出。完整事实、数字与条件请以原文为准。",
       "why": "ETF 净流入可以反映配置型需求，但不能单独解释价格。若以太坊跑赢比特币，可能代表资金在加密资产内部轮动，而不是整个风险偏好普遍升温。",
-      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500下跌0.04%；BTC下跌0.39%；美元/人民币下跌0.06%；单日 ETF 流量应视为确认信号，而不是交易指令。",
+      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500上涨0.06%；BTC下跌10.34%；美元/人民币下跌0.04%；单日 ETF 流量应视为确认信号，而不是交易指令。",
       "uncertain": "下一步看 ETF 连续多日净流、主要发行方资金占比、BTC 与 ETH 的相对强弱，以及美债收益率和美元是否反向变化。",
       "url": "https://www.coindesk.com/zh/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
       "sources": "原始来源：CoinDesk（优先来源）"
@@ -186,18 +186,18 @@
     },
     {
       "label": "标普 500",
-      "value": "7,401.26",
-      "change": -0.04
+      "value": "7,405.98",
+      "change": 0.06
     },
     {
       "label": "美元/人民币",
-      "value": "6.6601",
-      "change": -0.06
+      "value": "6.6606",
+      "change": -0.04
     },
     {
       "label": "BTC",
-      "value": "$59.4k",
-      "change": -0.39
+      "value": "$52.8k",
+      "change": -10.34
     }
   ],
   "calendar": [
@@ -231,7 +231,7 @@
     {
       "title": "美联储与风险资产",
       "status": "每日更新",
-      "update": "由于交易员展望就业数据和美联储会议，国债下跌",
+      "update": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
       "next": "通胀、就业、收益率及美联储沟通是否形成同一方向。",
       "story_id": "us-macro"
     },
