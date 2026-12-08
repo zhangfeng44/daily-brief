@@ -1,6 +1,6 @@
 {
-  "edition_title": "12 月 7 日，星期一",
-  "updated_label": "2026-12-07 15:55 北京时间",
+  "edition_title": "12 月 8 日，星期二",
+  "updated_label": "2026-12-08 18:51 北京时间",
   "estimated_minutes": 10,
   "market_label": "收盘或最近可得报价 · 非实时",
   "theme": "先分清事实、阅读框架和市场反应。政策利好与宏观风险可以并存；对中国经济尤其要观察地产、地方财政、价格、就业和人民币是否出现同向变化。",
@@ -39,10 +39,10 @@
       "id": "us-macro",
       "section": "lead",
       "source": "美国宏观 · Reuters · 优先来源",
-      "title": "11 月疲软就业报告使美联储数学计算变得复杂",
-      "original_title": "VIEW Soft November jobs report complicates Fed math",
+      "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
+      "original_title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
       "summary": "一句话：联储系统对通胀、就业和货币政策作出沟通。它会影响利率预期，但单位官员讲话不等同于 FOMC 的正式决定。",
-      "time": "22:33",
+      "time": "20:26",
       "minutes": 3,
       "tags": [
         [
@@ -58,21 +58,21 @@
           "crypto"
         ]
       ],
-      "fact": "标题线索：11 月疲软就业报告使美联储数学计算变得复杂。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike。完整事实、数字与条件请以原文为准。",
       "why": "市场真正交易的是“通胀回落是否足以允许更宽松的利率路径”。讲话若强调通胀风险，通常会让降息预期更谨慎；若强调就业转弱，方向可能相反。",
-      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500下跌1.47%；BTC上涨3.16%；美元/人民币上涨0.08%；应把该变动与利率、美元是否同向一起看。",
+      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500下跌1.02%；BTC下跌0.03%；美元/人民币上涨0.02%；应把该变动与利率、美元是否同向一起看。",
       "uncertain": "下一步看 CPI、PCE、非农就业、失业率，以及下一次 FOMC 声明和点阵图，而不是只根据一次讲话下注。",
-      "url": "https://www.reuters.com/business/view-soft-november-jobs-report-complicates-fed-math-2026-12-04/",
+      "url": "https://www.reuters.com/business/jobs-report-may-resurface-fed-debate-over-health-us-labor-market-wont-stop-rate-2026-12-07/",
       "sources": "原始来源：Reuters（优先来源）"
     },
     {
       "id": "trade-chain",
       "section": "lead",
-      "source": "全球贸易 · 待核查",
-      "title": "今日暂未取得主题相关的公开线索",
-      "original_title": "",
-      "summary": "自动采集未找到同时满足主题相关性和最低来源要求的条目，下一轮更新会重新检索。",
-      "time": "更新",
+      "source": "全球贸易 · Reuters · 优先来源",
+      "title": "China pledges to modernise factories as US trade truce nears expiry",
+      "original_title": "China pledges to modernise factories as US trade truce nears expiry",
+      "summary": "一句话：标题反映企业正通过产地、物流或供应链布局来应对美国关税。关税的影响正在从政策层面传导到具体采购与制造决策。",
+      "time": "14:27",
       "minutes": 3,
       "tags": [
         [
@@ -88,12 +88,12 @@
           "risk"
         ]
       ],
-      "fact": "今日尚无可展示的主题线索。市场数据仍可作为背景参考，但不应被当作该主题的新闻结论。",
+      "fact": "标题线索：China pledges to modernise factories as US trade truce nears expiry。完整事实、数字与条件请以原文为准。",
       "why": "这类案例的价值在于观察企业是否真的迁移订单和产能，而不只是宣布计划。若更多企业采取相似做法，关税成本会改变区域贸易流和部分行业的利润率。",
       "impact": "汽车零部件、电子、航运和北美制造链更值得跟踪。对中国相关资产，重点不是单一公司，而是转口、海外产能和订单转移是否形成趋势。",
       "uncertain": "下一步看关税生效范围、原产地规则、豁免条款，以及企业是否披露资本开支、库存或交付地的实质调整。",
-      "url": "",
-      "sources": "等待下一轮公开来源更新"
+      "url": "https://www.reuters.com/world/chinas-politburo-pledges-proactive-fiscal-policy-2027-2026-12-07/",
+      "sources": "原始来源：Reuters（优先来源）"
     },
     {
       "id": "china-risk",
@@ -128,11 +128,11 @@
     {
       "id": "us-markets",
       "section": "update",
-      "source": "美国市场 · Bloomberg · 优先来源",
-      "title": "股市因科技担忧和就业数据疲弱而下滑：市场总结",
-      "original_title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
-      "summary": "一句话：指数层面出现分化时，往往意味着盈利或宏观数据的利好不足以覆盖权重行业的压力。",
-      "time": "05:58",
+      "source": "美国市场 · Yahoo Finance UK · 扩展来源",
+      "title": "Nasdaq 100 Futures Drop 2.4% as Technology Shares Extend Losses Ahead of Fed Meeting: Dow Jones, S&P, Wall Street",
+      "original_title": "Nasdaq 100 Futures Drop 2.4% as Technology Shares Extend Losses Ahead of Fed Meeting: Dow Jones, S&P, Wall Street",
+      "summary": "US equity index futures indicated further losses for Wall Street on Monday, with declines in Tesla and Nvidia contributing to weakness across the technology sector ahead of Wednesday’s Federal Reserve interest rate announcement. Nasdaq 100 futures declined 2.",
+      "time": "22:17",
       "minutes": 1,
       "tags": [
         [
@@ -144,21 +144,21 @@
           "market"
         ]
       ],
-      "fact": "标题线索：股市因科技担忧和就业数据疲弱而下滑：市场总结。完整事实、数字与条件请以原文为准。",
+      "fact": "来源摘要：US equity index futures indicated further losses for Wall Street on Monday, with declines in Tesla and Nvidia contributing to weakness across the technology sector ahead of Wednesday’s Federal Reserve interest rate announcement. Nasdaq 100 futures declined 2. 标题线索：Nasdaq 100 Futures Drop 2.4% as Technology Shares Extend Losses Ahead of Fed Meeting: Dow Jones, S&P, Wall Street。完整事实、数字与条件请以原文为准。",
       "why": "如果芯片或大型科技股走弱，即便整体盈利不错，指数也可能承压，因为这些公司对标普和纳指的权重很高。要区分“市场整体变差”和“少数权重股拖累”。",
-      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500下跌1.47%；BTC上涨3.16%；美元/人民币上涨0.08%；若收益率同步上行，高估值板块通常更脆弱。",
+      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500下跌1.02%；BTC下跌0.03%；美元/人民币上涨0.02%；若收益率同步上行，高估值板块通常更脆弱。",
       "uncertain": "下一步看公司业绩指引、利润率和资本开支，而不是只看单季是否超预期；同时留意市场下跌是否扩散到非科技板块。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
-      "sources": "原始来源：Bloomberg（优先来源）"
+      "url": "https://uk.finance.yahoo.com/news/nasdaq-100-futures-drop-2-141729408.html",
+      "sources": "原始来源：Yahoo Finance UK（扩展来源）"
     },
     {
       "id": "bitcoin",
       "section": "update",
-      "source": "加密资产 · CoinDesk · 优先来源",
-      "title": "加密货币市场大跌之际，方舟投资买入Coinbase（COIN）和Circle（CRCL）股票",
-      "original_title": "加密货币市场大跌之际，方舟投资买入Coinbase（COIN）和Circle（CRCL）股票",
+      "source": "加密资产 · The Block · 扩展来源",
+      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "original_title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
       "summary": "一句话：ETF 资金变化与加密资产内部相对强弱同时出现，说明资金不仅在判断方向，也在选择配置对象。",
-      "time": "19:01",
+      "time": "14:11",
       "minutes": 1,
       "tags": [
         [
@@ -170,12 +170,12 @@
           "market"
         ]
       ],
-      "fact": "标题线索：加密货币市场大跌之际，方舟投资买入Coinbase（COIN）和Circle（CRCL）股票。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record。完整事实、数字与条件请以原文为准。",
       "why": "ETF 净流入可以反映配置型需求，但不能单独解释价格。若以太坊跑赢比特币，可能代表资金在加密资产内部轮动，而不是整个风险偏好普遍升温。",
-      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500下跌1.47%；BTC上涨3.16%；美元/人民币上涨0.08%；单日 ETF 流量应视为确认信号，而不是交易指令。",
+      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500下跌1.02%；BTC下跌0.03%；美元/人民币上涨0.02%；单日 ETF 流量应视为确认信号，而不是交易指令。",
       "uncertain": "下一步看 ETF 连续多日净流、主要发行方资金占比、BTC 与 ETH 的相对强弱，以及美债收益率和美元是否反向变化。",
-      "url": "https://www.coindesk.com/zh/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-      "sources": "原始来源：CoinDesk（优先来源）"
+      "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+      "sources": "原始来源：The Block（扩展来源）"
     }
   ],
   "markets": [
@@ -186,18 +186,18 @@
     },
     {
       "label": "标普 500",
-      "value": "7,297.07",
-      "change": -1.47
+      "value": "7,222.54",
+      "change": -1.02
     },
     {
       "label": "美元/人民币",
-      "value": "6.6656",
-      "change": 0.08
+      "value": "6.6717",
+      "change": 0.02
     },
     {
       "label": "BTC",
-      "value": "$47.9k",
-      "change": 3.16
+      "value": "$47.4k",
+      "change": -0.03
     }
   ],
   "calendar": [
@@ -231,7 +231,7 @@
     {
       "title": "美联储与风险资产",
       "status": "每日更新",
-      "update": "11 月疲软就业报告使美联储数学计算变得复杂",
+      "update": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
       "next": "通胀、就业、收益率及美联储沟通是否形成同一方向。",
       "story_id": "us-macro"
     },
@@ -245,7 +245,7 @@
     {
       "title": "BTC 与流动性",
       "status": "每日更新",
-      "update": "加密货币市场大跌之际，方舟投资买入Coinbase（COIN）和Circle（CRCL）股票",
+      "update": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
       "next": "ETF 资金、美元与实际利率、风险资产波动。",
       "story_id": "bitcoin"
     }
