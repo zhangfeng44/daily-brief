@@ -1,6 +1,6 @@
 {
-  "edition_title": "12 月 8 日，星期二",
-  "updated_label": "2026-12-08 18:51 北京时间",
+  "edition_title": "12 月 9 日，星期三",
+  "updated_label": "2026-12-09 19:07 北京时间",
   "estimated_minutes": 10,
   "market_label": "收盘或最近可得报价 · 非实时",
   "theme": "先分清事实、阅读框架和市场反应。政策利好与宏观风险可以并存；对中国经济尤其要观察地产、地方财政、价格、就业和人民币是否出现同向变化。",
@@ -60,7 +60,7 @@
       ],
       "fact": "标题线索：Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike。完整事实、数字与条件请以原文为准。",
       "why": "市场真正交易的是“通胀回落是否足以允许更宽松的利率路径”。讲话若强调通胀风险，通常会让降息预期更谨慎；若强调就业转弱，方向可能相反。",
-      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500下跌1.02%；BTC下跌0.03%；美元/人民币上涨0.02%；应把该变动与利率、美元是否同向一起看。",
+      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500上涨0.48%；BTC上涨2.71%；美元/人民币上涨0.11%；应把该变动与利率、美元是否同向一起看。",
       "uncertain": "下一步看 CPI、PCE、非农就业、失业率，以及下一次 FOMC 声明和点阵图，而不是只根据一次讲话下注。",
       "url": "https://www.reuters.com/business/jobs-report-may-resurface-fed-debate-over-health-us-labor-market-wont-stop-rate-2026-12-07/",
       "sources": "原始来源：Reuters（优先来源）"
@@ -69,10 +69,10 @@
       "id": "trade-chain",
       "section": "lead",
       "source": "全球贸易 · Reuters · 优先来源",
-      "title": "China pledges to modernise factories as US trade truce nears expiry",
-      "original_title": "China pledges to modernise factories as US trade truce nears expiry",
+      "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+      "original_title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
       "summary": "一句话：标题反映企业正通过产地、物流或供应链布局来应对美国关税。关税的影响正在从政策层面传导到具体采购与制造决策。",
-      "time": "14:27",
+      "time": "10:44",
       "minutes": 3,
       "tags": [
         [
@@ -88,21 +88,21 @@
           "risk"
         ]
       ],
-      "fact": "标题线索：China pledges to modernise factories as US trade truce nears expiry。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit。完整事实、数字与条件请以原文为准。",
       "why": "这类案例的价值在于观察企业是否真的迁移订单和产能，而不只是宣布计划。若更多企业采取相似做法，关税成本会改变区域贸易流和部分行业的利润率。",
       "impact": "汽车零部件、电子、航运和北美制造链更值得跟踪。对中国相关资产，重点不是单一公司，而是转口、海外产能和订单转移是否形成趋势。",
       "uncertain": "下一步看关税生效范围、原产地规则、豁免条款，以及企业是否披露资本开支、库存或交付地的实质调整。",
-      "url": "https://www.reuters.com/world/chinas-politburo-pledges-proactive-fiscal-policy-2027-2026-12-07/",
+      "url": "https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/",
       "sources": "原始来源：Reuters（优先来源）"
     },
     {
       "id": "china-risk",
       "section": "update",
-      "source": "中国宏观风险 · 待核查",
-      "title": "今日暂未取得主题相关的公开线索",
-      "original_title": "",
-      "summary": "自动采集未找到同时满足主题相关性和最低来源要求的条目，下一轮更新会重新检索。",
-      "time": "更新",
+      "source": "中国宏观风险 · China Labour Bulletin · 聚合线索，需核对",
+      "title": "Citi forecasts China's 2027 GDP growth to slow to 4.1% on export, property headwinds",
+      "original_title": "Citi forecasts China's 2027 GDP growth to slow to 4.1% on export, property headwinds",
+      "summary": "一句话：这是一条中国宏观风险线索。判断重点不在于标题是否悲观，而在于地产、地方财政、价格、就业或资本流动中是否有更多指标朝同一方向变化。",
+      "time": "15:58",
       "minutes": 2,
       "tags": [
         [
@@ -118,21 +118,21 @@
           "market"
         ]
       ],
-      "fact": "今日尚无可展示的主题线索。市场数据仍可作为背景参考，但不应被当作该主题的新闻结论。",
+      "fact": "标题线索：Citi forecasts China's 2027 GDP growth to slow to 4.1% on export, property headwinds。完整事实、数字与条件请以原文为准。",
       "why": "这些风险会相互传导：地产走弱影响地方收入和居民预期，价格偏弱影响企业利润，就业压力又会压低消费。单一指标转弱不必然构成系统性风险，但多项指标共振值得提高关注。",
       "impact": "对人民币和中国资产，风险信号若持续，通常会提高防御性需求并压低内需预期；对海外资产，重点看它是否影响全球需求、原材料和供应链订单。",
       "uncertain": "下一步看地产销售与价格、地方融资和财政支持、核心通胀、就业及人民币汇率；也要看政策是否给出规模、时点和执行主体明确的安排。",
-      "url": "",
-      "sources": "等待下一轮公开来源更新"
+      "url": "https://clb.org.hk/en/china/Citi-forecasts-China-s-2027-GDP-growth-to-slow-to-4-1-on-exp-bd27d3",
+      "sources": "原始来源：China Labour Bulletin（聚合线索，需核对）"
     },
     {
       "id": "us-markets",
       "section": "update",
-      "source": "美国市场 · Yahoo Finance UK · 扩展来源",
-      "title": "Nasdaq 100 Futures Drop 2.4% as Technology Shares Extend Losses Ahead of Fed Meeting: Dow Jones, S&P, Wall Street",
-      "original_title": "Nasdaq 100 Futures Drop 2.4% as Technology Shares Extend Losses Ahead of Fed Meeting: Dow Jones, S&P, Wall Street",
-      "summary": "US equity index futures indicated further losses for Wall Street on Monday, with declines in Tesla and Nvidia contributing to weakness across the technology sector ahead of Wednesday’s Federal Reserve interest rate announcement. Nasdaq 100 futures declined 2.",
-      "time": "22:17",
+      "source": "美国市场 · Reuters · 优先来源",
+      "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+      "original_title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+      "summary": "一句话：指数层面出现分化时，往往意味着盈利或宏观数据的利好不足以覆盖权重行业的压力。",
+      "time": "08:30",
       "minutes": 1,
       "tags": [
         [
@@ -144,21 +144,21 @@
           "market"
         ]
       ],
-      "fact": "来源摘要：US equity index futures indicated further losses for Wall Street on Monday, with declines in Tesla and Nvidia contributing to weakness across the technology sector ahead of Wednesday’s Federal Reserve interest rate announcement. Nasdaq 100 futures declined 2. 标题线索：Nasdaq 100 Futures Drop 2.4% as Technology Shares Extend Losses Ahead of Fed Meeting: Dow Jones, S&P, Wall Street。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：Wall Street indexes advance as tech rebounds, investors await Fed decision。完整事实、数字与条件请以原文为准。",
       "why": "如果芯片或大型科技股走弱，即便整体盈利不错，指数也可能承压，因为这些公司对标普和纳指的权重很高。要区分“市场整体变差”和“少数权重股拖累”。",
-      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500下跌1.02%；BTC下跌0.03%；美元/人民币上涨0.02%；若收益率同步上行，高估值板块通常更脆弱。",
+      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500上涨0.48%；BTC上涨2.71%；美元/人民币上涨0.11%；若收益率同步上行，高估值板块通常更脆弱。",
       "uncertain": "下一步看公司业绩指引、利润率和资本开支，而不是只看单季是否超预期；同时留意市场下跌是否扩散到非科技板块。",
-      "url": "https://uk.finance.yahoo.com/news/nasdaq-100-futures-drop-2-141729408.html",
-      "sources": "原始来源：Yahoo Finance UK（扩展来源）"
+      "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
+      "sources": "原始来源：Reuters（优先来源）"
     },
     {
       "id": "bitcoin",
       "section": "update",
-      "source": "加密资产 · The Block · 扩展来源",
-      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
-      "original_title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "source": "加密资产 · CoinDesk · 优先来源",
+      "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+      "original_title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
       "summary": "一句话：ETF 资金变化与加密资产内部相对强弱同时出现，说明资金不仅在判断方向，也在选择配置对象。",
-      "time": "14:11",
+      "time": "19:37",
       "minutes": 1,
       "tags": [
         [
@@ -170,12 +170,12 @@
           "market"
         ]
       ],
-      "fact": "标题线索：Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision。完整事实、数字与条件请以原文为准。",
       "why": "ETF 净流入可以反映配置型需求，但不能单独解释价格。若以太坊跑赢比特币，可能代表资金在加密资产内部轮动，而不是整个风险偏好普遍升温。",
-      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500下跌1.02%；BTC下跌0.03%；美元/人民币上涨0.02%；单日 ETF 流量应视为确认信号，而不是交易指令。",
+      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500上涨0.48%；BTC上涨2.71%；美元/人民币上涨0.11%；单日 ETF 流量应视为确认信号，而不是交易指令。",
       "uncertain": "下一步看 ETF 连续多日净流、主要发行方资金占比、BTC 与 ETH 的相对强弱，以及美债收益率和美元是否反向变化。",
-      "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-      "sources": "原始来源：The Block（扩展来源）"
+      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+      "sources": "原始来源：CoinDesk（优先来源）"
     }
   ],
   "markets": [
@@ -186,18 +186,18 @@
     },
     {
       "label": "标普 500",
-      "value": "7,222.54",
-      "change": -1.02
+      "value": "7,257.08",
+      "change": 0.48
     },
     {
       "label": "美元/人民币",
-      "value": "6.6717",
-      "change": 0.02
+      "value": "6.6736",
+      "change": 0.11
     },
     {
       "label": "BTC",
-      "value": "$47.4k",
-      "change": -0.03
+      "value": "$48.6k",
+      "change": 2.71
     }
   ],
   "calendar": [
@@ -238,14 +238,14 @@
     {
       "title": "中国宏观风险",
       "status": "每日更新",
-      "update": "今日暂未取得主题相关的公开线索",
+      "update": "Citi forecasts China's 2027 GDP growth to slow to 4.1% on export, property headwinds",
       "next": "地产、地方财政、价格、就业与人民币是否出现共振。",
       "story_id": "china-risk"
     },
     {
       "title": "BTC 与流动性",
       "status": "每日更新",
-      "update": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "update": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
       "next": "ETF 资金、美元与实际利率、风险资产波动。",
       "story_id": "bitcoin"
     }
