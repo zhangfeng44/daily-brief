@@ -1,6 +1,6 @@
 {
-  "edition_title": "12 月 10 日，星期四",
-  "updated_label": "2026-12-10 22:19 北京时间",
+  "edition_title": "12 月 11 日，星期五",
+  "updated_label": "2026-12-11 22:55 北京时间",
   "estimated_minutes": 10,
   "market_label": "收盘或最近可得报价 · 非实时",
   "theme": "先分清事实、阅读框架和市场反应。政策利好与宏观风险可以并存；对中国经济尤其要观察地产、地方财政、价格、就业和人民币是否出现同向变化。",
@@ -42,7 +42,7 @@
       "title": "美联储加息，预计还会有更多加息；沃什称通胀过高",
       "original_title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
       "summary": "一句话：联储系统对通胀、就业和货币政策作出沟通。它会影响利率预期，但单位官员讲话不等同于 FOMC 的正式决定。",
-      "time": "18:43",
+      "time": "19:04",
       "minutes": 3,
       "tags": [
         [
@@ -60,7 +60,7 @@
       ],
       "fact": "标题线索：美联储加息，预计还会有更多加息；沃什称通胀过高。完整事实、数字与条件请以原文为准。",
       "why": "市场真正交易的是“通胀回落是否足以允许更宽松的利率路径”。讲话若强调通胀风险，通常会让降息预期更谨慎；若强调就业转弱，方向可能相反。",
-      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500上涨0.01%；BTC下跌4.15%；美元/人民币下跌0.12%；应把该变动与利率、美元是否同向一起看。",
+      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500上涨0.13%；BTC下跌2.16%；美元/人民币下跌0.05%；应把该变动与利率、美元是否同向一起看。",
       "uncertain": "下一步看 CPI、PCE、非农就业、失业率，以及下一次 FOMC 声明和点阵图，而不是只根据一次讲话下注。",
       "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
       "sources": "原始来源：Reuters（优先来源）"
@@ -68,11 +68,11 @@
     {
       "id": "trade-chain",
       "section": "lead",
-      "source": "全球贸易 · Reuters · 优先来源",
-      "title": "中国1.16万亿美元的贸易顺差增加了习特会的赌注",
-      "original_title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+      "source": "全球贸易 · Bloomberg · 优先来源",
+      "title": "特朗普的关税削弱了美国在全球南方的地位",
+      "original_title": "Trump’s Tariffs Undermine US Standing in the Global South",
       "summary": "一句话：标题反映企业正通过产地、物流或供应链布局来应对美国关税。关税的影响正在从政策层面传导到具体采购与制造决策。",
-      "time": "10:44",
+      "time": "21:31",
       "minutes": 3,
       "tags": [
         [
@@ -88,12 +88,12 @@
           "risk"
         ]
       ],
-      "fact": "标题线索：中国1.16万亿美元的贸易顺差增加了习特会的赌注。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：特朗普的关税削弱了美国在全球南方的地位。完整事实、数字与条件请以原文为准。",
       "why": "这类案例的价值在于观察企业是否真的迁移订单和产能，而不只是宣布计划。若更多企业采取相似做法，关税成本会改变区域贸易流和部分行业的利润率。",
       "impact": "汽车零部件、电子、航运和北美制造链更值得跟踪。对中国相关资产，重点不是单一公司，而是转口、海外产能和订单转移是否形成趋势。",
       "uncertain": "下一步看关税生效范围、原产地规则、豁免条款，以及企业是否披露资本开支、库存或交付地的实质调整。",
-      "url": "https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/",
-      "sources": "原始来源：Reuters（优先来源）"
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/trump-s-tariffs-undermine-us-standing-in-the-global-south",
+      "sources": "原始来源：Bloomberg（优先来源）"
     },
     {
       "id": "china-risk",
@@ -129,10 +129,10 @@
       "id": "us-markets",
       "section": "update",
       "source": "美国市场 · Bloomberg.com · 优先来源",
-      "title": "Nscale 强调人工智能资金紧张，股市下跌：市场结束",
-      "original_title": "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap",
+      "title": "美联储押注、人工智能紧张扰乱交易，股市下跌：市场总结",
+      "original_title": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap",
       "summary": "一句话：指数层面出现分化时，往往意味着盈利或宏观数据的利好不足以覆盖权重行业的压力。",
-      "time": "22:05",
+      "time": "07:05",
       "minutes": 1,
       "tags": [
         [
@@ -144,9 +144,9 @@
           "market"
         ]
       ],
-      "fact": "标题线索：Nscale 强调人工智能资金紧张，股市下跌：市场结束。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：美联储押注、人工智能紧张扰乱交易，股市下跌：市场总结。完整事实、数字与条件请以原文为准。",
       "why": "如果芯片或大型科技股走弱，即便整体盈利不错，指数也可能承压，因为这些公司对标普和纳指的权重很高。要区分“市场整体变差”和“少数权重股拖累”。",
-      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500上涨0.01%；BTC下跌4.15%；美元/人民币下跌0.12%；若收益率同步上行，高估值板块通常更脆弱。",
+      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500上涨0.13%；BTC下跌2.16%；美元/人民币下跌0.05%；若收益率同步上行，高估值板块通常更脆弱。",
       "uncertain": "下一步看公司业绩指引、利润率和资本开支，而不是只看单季是否超预期；同时留意市场下跌是否扩散到非科技板块。",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
       "sources": "原始来源：Bloomberg.com（优先来源）"
@@ -155,10 +155,10 @@
       "id": "bitcoin",
       "section": "update",
       "source": "加密资产 · CoinDesk · 优先来源",
-      "title": "比特币几乎没有变化，因为 ETF 资金流入回归，并且在美联储决定之前期权中仍存在恐惧",
-      "original_title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+      "title": "新的 Lummis 法案将禁止比特币 ETF 在量子分叉后放弃代币",
+      "original_title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
       "summary": "一句话：ETF 资金变化与加密资产内部相对强弱同时出现，说明资金不仅在判断方向，也在选择配置对象。",
-      "time": "19:37",
+      "time": "13:55",
       "minutes": 1,
       "tags": [
         [
@@ -170,11 +170,11 @@
           "market"
         ]
       ],
-      "fact": "标题线索：比特币几乎没有变化，因为 ETF 资金流入回归，并且在美联储决定之前期权中仍存在恐惧。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：新的 Lummis 法案将禁止比特币 ETF 在量子分叉后放弃代币。完整事实、数字与条件请以原文为准。",
       "why": "ETF 净流入可以反映配置型需求，但不能单独解释价格。若以太坊跑赢比特币，可能代表资金在加密资产内部轮动，而不是整个风险偏好普遍升温。",
-      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500上涨0.01%；BTC下跌4.15%；美元/人民币下跌0.12%；单日 ETF 流量应视为确认信号，而不是交易指令。",
+      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500上涨0.13%；BTC下跌2.16%；美元/人民币下跌0.05%；单日 ETF 流量应视为确认信号，而不是交易指令。",
       "uncertain": "下一步看 ETF 连续多日净流、主要发行方资金占比、BTC 与 ETH 的相对强弱，以及美债收益率和美元是否反向变化。",
-      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+      "url": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
       "sources": "原始来源：CoinDesk（优先来源）"
     }
   ],
@@ -186,18 +186,18 @@
     },
     {
       "label": "标普 500",
-      "value": "7,258.07",
-      "change": 0.01
+      "value": "7,055.54",
+      "change": 0.13
     },
     {
       "label": "美元/人民币",
-      "value": "6.6661",
-      "change": -0.12
+      "value": "6.6704",
+      "change": -0.05
     },
     {
       "label": "BTC",
-      "value": "$48.3k",
-      "change": -4.15
+      "value": "$45.9k",
+      "change": -2.16
     }
   ],
   "calendar": [
@@ -245,7 +245,7 @@
     {
       "title": "BTC 与流动性",
       "status": "每日更新",
-      "update": "比特币几乎没有变化，因为 ETF 资金流入回归，并且在美联储决定之前期权中仍存在恐惧",
+      "update": "新的 Lummis 法案将禁止比特币 ETF 在量子分叉后放弃代币",
       "next": "ETF 资金、美元与实际利率、风险资产波动。",
       "story_id": "bitcoin"
     }
