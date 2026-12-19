@@ -1,6 +1,6 @@
 {
-  "edition_title": "12 月 18 日，星期五",
-  "updated_label": "2026-12-18 13:08 北京时间",
+  "edition_title": "12 月 19 日，星期六",
+  "updated_label": "2026-12-19 12:59 北京时间",
   "estimated_minutes": 10,
   "market_label": "收盘或最近可得报价 · 非实时",
   "theme": "先分清事实、阅读框架和市场反应。政策利好与宏观风险可以并存；对中国经济尤其要观察地产、地方财政、价格、就业和人民币是否出现同向变化。",
@@ -38,11 +38,11 @@
     {
       "id": "us-macro",
       "section": "lead",
-      "source": "美国宏观 · Yahoo Finance · 扩展来源",
-      "title": "经济学家比尔·亚当斯聚焦美联储抑制通胀+保住就​​业的挑战",
-      "original_title": "Economist Bill Adams Zooms in On Fed’s Challenge of Taming Inflation + Preserving Jobs",
-      "summary": "最新的零售销售数据揭示了美国消费者实力的哪些方面？它们对 2027 年的经济增长意味着什么？第五第三商业银行首席美国经济学家比尔·亚当斯 (Bill Adams) 加入 NYSE Live 分析 11 月情况",
-      "time": "00:42",
+      "source": "美国宏观 · Bloomberg · 优先来源",
+      "title": "美联储的点阵图混淆了通胀信息",
+      "original_title": "The Fed’s Dot Plot Muddles the Message on Inflation",
+      "summary": "一句话：联储系统对通胀、就业和货币政策作出沟通。它会影响利率预期，但单位官员讲话不等同于 FOMC 的正式决定。",
+      "time": "19:00",
       "minutes": 3,
       "tags": [
         [
@@ -58,21 +58,21 @@
           "crypto"
         ]
       ],
-      "fact": "来源摘要：最新的零售销售数据揭示了美国消费者实力的哪些方面？它们对 2027 年的经济增长意味着什么？第五第三商业银行首席美国经济学家比尔·亚当斯 (Bill Adams) 加入 NYSE Live 分析 11 月情况 标题线索：经济学家比尔·亚当斯聚焦美联储抑制通胀+保住就​​业的挑战。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：美联储的点阵图混淆了通胀信息。完整事实、数字与条件请以原文为准。",
       "why": "市场真正交易的是“通胀回落是否足以允许更宽松的利率路径”。讲话若强调通胀风险，通常会让降息预期更谨慎；若强调就业转弱，方向可能相反。",
-      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500上涨3.19%；BTC上涨1.29%；美元/人民币下跌0.08%；应把该变动与利率、美元是否同向一起看。",
+      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500上涨1.46%；BTC上涨4.75%；美元/人民币下跌0.03%；应把该变动与利率、美元是否同向一起看。",
       "uncertain": "下一步看 CPI、PCE、非农就业、失业率，以及下一次 FOMC 声明和点阵图，而不是只根据一次讲话下注。",
-      "url": "https://finance.yahoo.com/video/economist-bill-adams-zooms-fed-164228000.html",
-      "sources": "原始来源：Yahoo Finance（扩展来源）"
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-18/federal-reserve-s-dot-plot-muddles-the-message-on-inflation",
+      "sources": "原始来源：Bloomberg（优先来源）"
     },
     {
       "id": "trade-chain",
       "section": "lead",
-      "source": "全球贸易 · South China Morning Post · 扩展来源",
-      "title": "意见 |特朗普的关税只是改变了美国对中国的依赖",
-      "original_title": "Opinion | Trump tariffs merely rerouted US dependence on China",
-      "summary": "这些关税转移了直接贸易，但美国科技野心的关键工业产能仍然集中在东亚和东南亚。",
-      "time": "09:30",
+      "source": "全球贸易 · BNN Bloomberg · 优先来源",
+      "title": "在加强与巴西和加拿大的关系后，墨西哥将继续推动与美国达成贸易协议",
+      "original_title": "Mexico will continue pushing for trade deal with U.S. after boosting ties with Brazil and Canada",
+      "summary": "墨西哥总统克劳迪娅·谢因鲍姆表示，与巴西和加拿大达成的协议不会取代其与美国的密切贸易关系。",
+      "time": "05:44",
       "minutes": 3,
       "tags": [
         [
@@ -88,12 +88,12 @@
           "risk"
         ]
       ],
-      "fact": "来源摘要：这些关税转移了直接贸易，但美国科技野心的关键工业产能仍然集中在东亚和东南亚。 标题线索：意见 |特朗普的关税只是改变了美国对中国的依赖。完整事实、数字与条件请以原文为准。",
+      "fact": "来源摘要：墨西哥总统克劳迪娅·谢因鲍姆表示，与巴西和加拿大达成的协议不会取代其与美国的密切贸易关系。 标题线索：在加强与巴西和加拿大的关系后，墨西哥将继续推动与美国达成贸易协议。完整事实、数字与条件请以原文为准。",
       "why": "这类案例的价值在于观察企业是否真的迁移订单和产能，而不只是宣布计划。若更多企业采取相似做法，关税成本会改变区域贸易流和部分行业的利润率。",
       "impact": "汽车零部件、电子、航运和北美制造链更值得跟踪。对中国相关资产，重点不是单一公司，而是转口、海外产能和订单转移是否形成趋势。",
       "uncertain": "下一步看关税生效范围、原产地规则、豁免条款，以及企业是否披露资本开支、库存或交付地的实质调整。",
-      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
-      "sources": "原始来源：South China Morning Post（扩展来源）"
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/16/mexico-will-continue-pushing-for-trade-deal-with-us-after-boosting-ties-with-brazil-and-canada/",
+      "sources": "原始来源：BNN Bloomberg（优先来源）"
     },
     {
       "id": "china-risk",
@@ -132,7 +132,7 @@
       "title": "科技股上涨，纳斯达克指数上涨逾 4%",
       "original_title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
       "summary": "一句话：指数层面出现分化时，往往意味着盈利或宏观数据的利好不足以覆盖权重行业的压力。",
-      "time": "08:17",
+      "time": "19:11",
       "minutes": 1,
       "tags": [
         [
@@ -146,7 +146,7 @@
       ],
       "fact": "标题线索：科技股上涨，纳斯达克指数上涨逾 4%。完整事实、数字与条件请以原文为准。",
       "why": "如果芯片或大型科技股走弱，即便整体盈利不错，指数也可能承压，因为这些公司对标普和纳指的权重很高。要区分“市场整体变差”和“少数权重股拖累”。",
-      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500上涨3.19%；BTC上涨1.29%；美元/人民币下跌0.08%；若收益率同步上行，高估值板块通常更脆弱。",
+      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500上涨1.46%；BTC上涨4.75%；美元/人民币下跌0.03%；若收益率同步上行，高估值板块通常更脆弱。",
       "uncertain": "下一步看公司业绩指引、利润率和资本开支，而不是只看单季是否超预期；同时留意市场下跌是否扩散到非科技板块。",
       "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
       "sources": "原始来源：Reuters（优先来源）"
@@ -172,7 +172,7 @@
       ],
       "fact": "标题线索：Coinbase（COIN）向加密货币投资者推出贝莱德（BLK）旗下iShares ETF。完整事实、数字与条件请以原文为准。",
       "why": "ETF 净流入可以反映配置型需求，但不能单独解释价格。若以太坊跑赢比特币，可能代表资金在加密资产内部轮动，而不是整个风险偏好普遍升温。",
-      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500上涨3.19%；BTC上涨1.29%；美元/人民币下跌0.08%；单日 ETF 流量应视为确认信号，而不是交易指令。",
+      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500上涨1.46%；BTC上涨4.75%；美元/人民币下跌0.03%；单日 ETF 流量应视为确认信号，而不是交易指令。",
       "uncertain": "下一步看 ETF 连续多日净流、主要发行方资金占比、BTC 与 ETH 的相对强弱，以及美债收益率和美元是否反向变化。",
       "url": "https://www.coindesk.com/zh/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
       "sources": "原始来源：CoinDesk（优先来源）"
@@ -186,18 +186,18 @@
     },
     {
       "label": "标普 500",
-      "value": "7,196.60",
-      "change": 3.19
+      "value": "7,301.33",
+      "change": 1.46
     },
     {
       "label": "美元/人民币",
-      "value": "6.7054",
-      "change": -0.08
+      "value": "6.7034",
+      "change": -0.03
     },
     {
       "label": "BTC",
-      "value": "$44.6k",
-      "change": 1.29
+      "value": "$46.9k",
+      "change": 4.75
     }
   ],
   "calendar": [
@@ -231,7 +231,7 @@
     {
       "title": "美联储与风险资产",
       "status": "每日更新",
-      "update": "经济学家比尔·亚当斯聚焦美联储抑制通胀+保住就​​业的挑战",
+      "update": "美联储的点阵图混淆了通胀信息",
       "next": "通胀、就业、收益率及美联储沟通是否形成同一方向。",
       "story_id": "us-macro"
     },
