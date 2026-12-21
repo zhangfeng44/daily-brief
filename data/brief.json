@@ -1,6 +1,6 @@
 {
-  "edition_title": "12 月 20 日，星期日",
-  "updated_label": "2026-12-20 12:50 北京时间",
+  "edition_title": "12 月 21 日，星期一",
+  "updated_label": "2026-12-21 13:24 北京时间",
   "estimated_minutes": 10,
   "market_label": "收盘或最近可得报价 · 非实时",
   "theme": "先分清事实、阅读框架和市场反应。政策利好与宏观风险可以并存；对中国经济尤其要观察地产、地方财政、价格、就业和人民币是否出现同向变化。",
@@ -38,8 +38,8 @@
     {
       "id": "us-macro",
       "section": "lead",
-      "source": "美国宏观 · Bloomberg · 优先来源",
-      "title": "美联储的点阵图混淆了通胀信息",
+      "source": "美国宏观 · Bloomberg.com · 优先来源",
+      "title": "The Fed’s Dot Plot Muddles the Message on Inflation",
       "original_title": "The Fed’s Dot Plot Muddles the Message on Inflation",
       "summary": "一句话：联储系统对通胀、就业和货币政策作出沟通。它会影响利率预期，但单位官员讲话不等同于 FOMC 的正式决定。",
       "time": "19:00",
@@ -58,18 +58,18 @@
           "crypto"
         ]
       ],
-      "fact": "标题线索：美联储的点阵图混淆了通胀信息。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：The Fed’s Dot Plot Muddles the Message on Inflation。完整事实、数字与条件请以原文为准。",
       "why": "市场真正交易的是“通胀回落是否足以允许更宽松的利率路径”。讲话若强调通胀风险，通常会让降息预期更谨慎；若强调就业转弱，方向可能相反。",
-      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500上涨1.46%；BTC上涨1.61%；美元/人民币下跌0.03%；应把该变动与利率、美元是否同向一起看。",
+      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500上涨1.46%；BTC下跌3.23%；美元/人民币持平0.00%；应把该变动与利率、美元是否同向一起看。",
       "uncertain": "下一步看 CPI、PCE、非农就业、失业率，以及下一次 FOMC 声明和点阵图，而不是只根据一次讲话下注。",
       "url": "https://www.bloomberg.com/opinion/articles/2026-12-18/federal-reserve-s-dot-plot-muddles-the-message-on-inflation",
-      "sources": "原始来源：Bloomberg（优先来源）"
+      "sources": "原始来源：Bloomberg.com（优先来源）"
     },
     {
       "id": "trade-chain",
       "section": "lead",
       "source": "全球贸易 · Reuters · 优先来源",
-      "title": "美中贸易休战后洛杉矶集装箱港口将打破吞吐量纪录",
+      "title": "Los Angeles container port set to break volume record after US-China trade truce",
       "original_title": "Los Angeles container port set to break volume record after US-China trade truce",
       "summary": "一句话：标题反映企业正通过产地、物流或供应链布局来应对美国关税。关税的影响正在从政策层面传导到具体采购与制造决策。",
       "time": "03:11",
@@ -88,7 +88,7 @@
           "risk"
         ]
       ],
-      "fact": "标题线索：美中贸易休战后洛杉矶集装箱港口将打破吞吐量纪录。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：Los Angeles container port set to break volume record after US-China trade truce。完整事实、数字与条件请以原文为准。",
       "why": "这类案例的价值在于观察企业是否真的迁移订单和产能，而不只是宣布计划。若更多企业采取相似做法，关税成本会改变区域贸易流和部分行业的利润率。",
       "impact": "汽车零部件、电子、航运和北美制造链更值得跟踪。对中国相关资产，重点不是单一公司，而是转口、海外产能和订单转移是否形成趋势。",
       "uncertain": "下一步看关税生效范围、原产地规则、豁免条款，以及企业是否披露资本开支、库存或交付地的实质调整。",
@@ -129,10 +129,10 @@
       "id": "us-markets",
       "section": "update",
       "source": "美国市场 · Reuters · 优先来源",
-      "title": "科技股上涨，纳斯达克指数上涨逾 4%",
-      "original_title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+      "title": "Stocks close higher for third day but Micron weighs on chip rally",
+      "original_title": "Stocks close higher for third day but Micron weighs on chip rally",
       "summary": "一句话：指数层面出现分化时，往往意味着盈利或宏观数据的利好不足以覆盖权重行业的压力。",
-      "time": "19:11",
+      "time": "18:55",
       "minutes": 1,
       "tags": [
         [
@@ -144,11 +144,11 @@
           "market"
         ]
       ],
-      "fact": "标题线索：科技股上涨，纳斯达克指数上涨逾 4%。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：Stocks close higher for third day but Micron weighs on chip rally。完整事实、数字与条件请以原文为准。",
       "why": "如果芯片或大型科技股走弱，即便整体盈利不错，指数也可能承压，因为这些公司对标普和纳指的权重很高。要区分“市场整体变差”和“少数权重股拖累”。",
-      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500上涨1.46%；BTC上涨1.61%；美元/人民币下跌0.03%；若收益率同步上行，高估值板块通常更脆弱。",
+      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500上涨1.46%；BTC下跌3.23%；美元/人民币持平0.00%；若收益率同步上行，高估值板块通常更脆弱。",
       "uncertain": "下一步看公司业绩指引、利润率和资本开支，而不是只看单季是否超预期；同时留意市场下跌是否扩散到非科技板块。",
-      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+      "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
       "sources": "原始来源：Reuters（优先来源）"
     },
     {
@@ -172,7 +172,7 @@
       ],
       "fact": "标题线索：比特币上涨6%突破4.7万美元，加密货币反弹致BTC和ETH空头爆仓3.13亿美元。完整事实、数字与条件请以原文为准。",
       "why": "ETF 净流入可以反映配置型需求，但不能单独解释价格。若以太坊跑赢比特币，可能代表资金在加密资产内部轮动，而不是整个风险偏好普遍升温。",
-      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500上涨1.46%；BTC上涨1.61%；美元/人民币下跌0.03%；单日 ETF 流量应视为确认信号，而不是交易指令。",
+      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500上涨1.46%；BTC下跌3.23%；美元/人民币持平0.00%；单日 ETF 流量应视为确认信号，而不是交易指令。",
       "uncertain": "下一步看 ETF 连续多日净流、主要发行方资金占比、BTC 与 ETH 的相对强弱，以及美债收益率和美元是否反向变化。",
       "url": "https://www.coindesk.com/zh/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
       "sources": "原始来源：CoinDesk（优先来源）"
@@ -191,13 +191,13 @@
     },
     {
       "label": "美元/人民币",
-      "value": "6.7034",
-      "change": -0.03
+      "value": "6.7055",
+      "change": 0.0
     },
     {
       "label": "BTC",
-      "value": "$46.4k",
-      "change": 1.61
+      "value": "$45.5k",
+      "change": -3.23
     }
   ],
   "calendar": [
@@ -231,7 +231,7 @@
     {
       "title": "美联储与风险资产",
       "status": "每日更新",
-      "update": "美联储的点阵图混淆了通胀信息",
+      "update": "The Fed’s Dot Plot Muddles the Message on Inflation",
       "next": "通胀、就业、收益率及美联储沟通是否形成同一方向。",
       "story_id": "us-macro"
     },
