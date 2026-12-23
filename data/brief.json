@@ -1,6 +1,6 @@
 {
-  "edition_title": "12 月 22 日，星期二",
-  "updated_label": "2026-12-22 14:36 北京时间",
+  "edition_title": "12 月 23 日，星期三",
+  "updated_label": "2026-12-23 13:51 北京时间",
   "estimated_minutes": 10,
   "market_label": "收盘或最近可得报价 · 非实时",
   "theme": "先分清事实、阅读框架和市场反应。政策利好与宏观风险可以并存；对中国经济尤其要观察地产、地方财政、价格、就业和人民币是否出现同向变化。",
@@ -38,11 +38,11 @@
     {
       "id": "us-macro",
       "section": "lead",
-      "source": "美国宏观 · Yahoo Finance Singapore · 扩展来源",
-      "title": "纽约联储调查发现接受新工作所需的工资创历史新高",
-      "original_title": "NY Fed survey finds wage needed to accept new job at record high",
-      "summary": "作者：迈克尔·S.",
-      "time": "02:29",
+      "source": "美国宏观 · 待核查",
+      "title": "今日暂未取得主题相关的公开线索",
+      "original_title": "",
+      "summary": "自动采集未找到同时满足主题相关性和最低来源要求的条目，下一轮更新会重新检索。",
+      "time": "更新",
       "minutes": 3,
       "tags": [
         [
@@ -58,21 +58,21 @@
           "crypto"
         ]
       ],
-      "fact": "来源摘要：作者：迈克尔·S. 标题线索：纽约联储调查发现接受新工作所需的工资创历史新高。完整事实、数字与条件请以原文为准。",
+      "fact": "今日尚无可展示的主题线索。市场数据仍可作为背景参考，但不应被当作该主题的新闻结论。",
       "why": "市场真正交易的是“通胀回落是否足以允许更宽松的利率路径”。讲话若强调通胀风险，通常会让降息预期更谨慎；若强调就业转弱，方向可能相反。",
-      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500上涨0.66%；BTC下跌3.39%；美元/人民币上涨0.03%；应把该变动与利率、美元是否同向一起看。",
+      "impact": "对美股和 BTC，最直接的传导是美债收益率与美元。当前页面市场快照为：标普 500上涨0.66%；BTC上涨4.67%；美元/人民币上涨0.03%；应把该变动与利率、美元是否同向一起看。",
       "uncertain": "下一步看 CPI、PCE、非农就业、失业率，以及下一次 FOMC 声明和点阵图，而不是只根据一次讲话下注。",
-      "url": "https://sg.finance.yahoo.com/news/ny-fed-survey-finds-wage-182904990.html",
-      "sources": "原始来源：Yahoo Finance Singapore（扩展来源）"
+      "url": "",
+      "sources": "等待下一轮公开来源更新"
     },
     {
       "id": "trade-chain",
       "section": "lead",
-      "source": "全球贸易 · Bloomberg.com · 优先来源",
-      "title": "随着最后期限临近，特朗普对加拿大汽车行业征收 50% 关税的威胁悬而未决",
-      "original_title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
+      "source": "全球贸易 · Reuters · 优先来源",
+      "title": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle",
+      "original_title": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle",
       "summary": "一句话：标题反映企业正通过产地、物流或供应链布局来应对美国关税。关税的影响正在从政策层面传导到具体采购与制造决策。",
-      "time": "01:00",
+      "time": "05:17",
       "minutes": 3,
       "tags": [
         [
@@ -88,12 +88,12 @@
           "risk"
         ]
       ],
-      "fact": "标题线索：随着最后期限临近，特朗普对加拿大汽车行业征收 50% 关税的威胁悬而未决。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：Canada diversifies trade in tariff-free sectors, while manufacturers struggle。完整事实、数字与条件请以原文为准。",
       "why": "这类案例的价值在于观察企业是否真的迁移订单和产能，而不只是宣布计划。若更多企业采取相似做法，关税成本会改变区域贸易流和部分行业的利润率。",
       "impact": "汽车零部件、电子、航运和北美制造链更值得跟踪。对中国相关资产，重点不是单一公司，而是转口、海外产能和订单转移是否形成趋势。",
       "uncertain": "下一步看关税生效范围、原产地规则、豁免条款，以及企业是否披露资本开支、库存或交付地的实质调整。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/trump-s-50-tariff-threat-on-hangs-over-canada-auto-sector-as-deadline-nears",
-      "sources": "原始来源：Bloomberg.com（优先来源）"
+      "url": "https://www.reuters.com/markets/us/canada-diversifies-trade-tariff-free-sectors-while-manufacturers-struggle-2026-12-22/",
+      "sources": "原始来源：Reuters（优先来源）"
     },
     {
       "id": "china-risk",
@@ -128,11 +128,11 @@
     {
       "id": "us-markets",
       "section": "update",
-      "source": "美国市场 · Yahoo Finance · 扩展来源",
-      "title": "亚洲股市攀升，台湾、韩国领涨；印度滑倒",
-      "original_title": "Asian stocks climb as Taiwan, South Korea lead gains; India slips",
-      "summary": "Investing.com——亚洲股市周一上涨，台湾和韩国的科技股市场表现出色，因围绕人工智能的新乐观情绪支撑了市场情绪，而印度股市下跌，投资者基本上忽视了美国限制中国获得先进芯片的新举措。",
-      "time": "11:42",
+      "source": "美国市场 · Yahoo Finance UK · 扩展来源",
+      "title": "Nasdaq and S&P 500 Futures Advance as Markets Assess AI Export Restrictions, Data Centre Financing and Oil Supplies: Wall Street",
+      "original_title": "Nasdaq and S&P 500 Futures Advance as Markets Assess AI Export Restrictions, Data Centre Financing and Oil Supplies: Wall Street",
+      "summary": "US equity futures moved higher on Monday as investors prepared for a shortened Christmas trading week and assessed developments across the artificial intelligence, semiconductor and energy sectors. Market attention was focused on newly approved Senate measures targeting advanced chip exports to China, reports concerning an experimental model developed by",
+      "time": "18:22",
       "minutes": 1,
       "tags": [
         [
@@ -144,21 +144,21 @@
           "market"
         ]
       ],
-      "fact": "来源摘要：Investing.com——亚洲股市周一上涨，台湾和韩国的科技股市场表现出色，因围绕人工智能的新乐观情绪支撑了市场情绪，而印度股市下跌，投资者基本上忽视了美国限制中国获得先进芯片的新举措。 标题线索：亚洲股市攀升，台湾、韩国领涨；印度滑倒。完整事实、数字与条件请以原文为准。",
+      "fact": "来源摘要：US equity futures moved higher on Monday as investors prepared for a shortened Christmas trading week and assessed developments across the artificial intelligence, semiconductor and energy sectors. Market attention was focused on newly approved Senate measures targeting advanced chip exports to China, reports concerning an experimental model developed by 标题线索：Nasdaq and S&P 500 Futures Advance as Markets Assess AI Export Restrictions, Data Centre Financing and Oil Supplies: Wall Street。完整事实、数字与条件请以原文为准。",
       "why": "如果芯片或大型科技股走弱，即便整体盈利不错，指数也可能承压，因为这些公司对标普和纳指的权重很高。要区分“市场整体变差”和“少数权重股拖累”。",
-      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500上涨0.66%；BTC下跌3.39%；美元/人民币上涨0.03%；若收益率同步上行，高估值板块通常更脆弱。",
+      "impact": "观察半导体、云计算资本开支和大盘成长股的相对表现。当前页面市场快照为：标普 500上涨0.66%；BTC上涨4.67%；美元/人民币上涨0.03%；若收益率同步上行，高估值板块通常更脆弱。",
       "uncertain": "下一步看公司业绩指引、利润率和资本开支，而不是只看单季是否超预期；同时留意市场下跌是否扩散到非科技板块。",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-rise-ai-optimism-034204998.html",
-      "sources": "原始来源：Yahoo Finance（扩展来源）"
+      "url": "https://uk.finance.yahoo.com/news/nasdaq-p-500-futures-advance-102205820.html",
+      "sources": "原始来源：Yahoo Finance UK（扩展来源）"
     },
     {
       "id": "bitcoin",
       "section": "update",
       "source": "加密资产 · CoinDesk · 优先来源",
-      "title": "比特币上涨6%突破4.7万美元，加密货币反弹致BTC和ETH空头爆仓3.13亿美元",
-      "original_title": "比特币上涨6%突破4.7万美元，加密货币反弹致BTC和ETH空头爆仓3.13亿美元",
+      "title": "BTC price news: What next for Bitcoin as rally stalls near $45,500",
+      "original_title": "BTC price news: What next for Bitcoin as rally stalls near $45,500",
       "summary": "一句话：ETF 资金变化与加密资产内部相对强弱同时出现，说明资金不仅在判断方向，也在选择配置对象。",
-      "time": "20:39",
+      "time": "13:21",
       "minutes": 1,
       "tags": [
         [
@@ -170,11 +170,11 @@
           "market"
         ]
       ],
-      "fact": "标题线索：比特币上涨6%突破4.7万美元，加密货币反弹致BTC和ETH空头爆仓3.13亿美元。完整事实、数字与条件请以原文为准。",
+      "fact": "标题线索：BTC price news: What next for Bitcoin as rally stalls near $45,500。完整事实、数字与条件请以原文为准。",
       "why": "ETF 净流入可以反映配置型需求，但不能单独解释价格。若以太坊跑赢比特币，可能代表资金在加密资产内部轮动，而不是整个风险偏好普遍升温。",
-      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500上涨0.66%；BTC下跌3.39%；美元/人民币上涨0.03%；单日 ETF 流量应视为确认信号，而不是交易指令。",
+      "impact": "BTC 更需要与美元、实际利率和美股风险偏好一起看。当前页面市场快照为：标普 500上涨0.66%；BTC上涨4.67%；美元/人民币上涨0.03%；单日 ETF 流量应视为确认信号，而不是交易指令。",
       "uncertain": "下一步看 ETF 连续多日净流、主要发行方资金占比、BTC 与 ETH 的相对强弱，以及美债收益率和美元是否反向变化。",
-      "url": "https://www.coindesk.com/zh/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
       "sources": "原始来源：CoinDesk（优先来源）"
     }
   ],
@@ -191,13 +191,13 @@
     },
     {
       "label": "美元/人民币",
-      "value": "6.7070",
+      "value": "6.7075",
       "change": 0.03
     },
     {
       "label": "BTC",
-      "value": "$44.8k",
-      "change": -3.39
+      "value": "$47.1k",
+      "change": 4.67
     }
   ],
   "calendar": [
@@ -231,7 +231,7 @@
     {
       "title": "美联储与风险资产",
       "status": "每日更新",
-      "update": "纽约联储调查发现接受新工作所需的工资创历史新高",
+      "update": "今日暂未取得主题相关的公开线索",
       "next": "通胀、就业、收益率及美联储沟通是否形成同一方向。",
       "story_id": "us-macro"
     },
@@ -245,7 +245,7 @@
     {
       "title": "BTC 与流动性",
       "status": "每日更新",
-      "update": "比特币上涨6%突破4.7万美元，加密货币反弹致BTC和ETH空头爆仓3.13亿美元",
+      "update": "BTC price news: What next for Bitcoin as rally stalls near $45,500",
       "next": "ETF 资金、美元与实际利率、风险资产波动。",
       "story_id": "bitcoin"
     }
